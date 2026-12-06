@@ -231,8 +231,12 @@ a {
 }
 
 
-.cardImg{
+.cardImg {
+    width: 100%;
+    height: 400px;           /* Подбери под дизайн: 350–400px */
+    object-fit: cover;      /* Обрезает лишнее, не искажая пропорции */
     border-radius: 25px 25px 5px 5px;
+    display: block;
 }
 
 .title {
