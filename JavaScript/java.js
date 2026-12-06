@@ -124,15 +124,15 @@ const products = [
   { title: "Для мужчины", price: "3600 ₽", img: "assets/image/ДляМужчин/ДляМужчин25.webp", category: "Для мужчин" },
 
   // ── Выписка (Роддом1 … Роддом9) ──
-  { title: "На выписку из роддома", price: "3600 ₽", img: "assets/image/Выписка/Роддом1.webp", category: "Выписка" },
-  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/Роддом2.webp", category: "Выписка" },
-  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/Роддом3.webp", category: "Выписка" },
-  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/Роддом4.webp", category: "Выписка" },
-  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/Роддом5.webp", category: "Выписка" },
-  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/Роддом6.webp", category: "Выписка" },
-  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/Роддом7.webp", category: "Выписка" },
-  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/Роддом8.webp", category: "Выписка" },
-  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/Роддом9.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "3600 ₽", img: "assets/image/Выписка/РодДом1.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/РодДом2.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/РодДом3.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/РодДом4.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/РодДом5.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/РодДом6.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/РодДом7.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/РодДом8.webp", category: "Выписка" },
+  { title: "На выписку из роддома", price: "5980 ₽", img: "assets/image/Выписка/РодДом9.webp", category: "Выписка" },
 
   // ── Годовасик (4 файла) ──
   { title: "Годовасик", price: "3600 ₽", img: "assets/image/Годовасик/Годовасик1.webp", category: "Годовасик" },
